@@ -1,0 +1,17 @@
+{
+  "name": "winter-ice-etch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Every winter, the village marks its frozen pond with a trail of stars. Slide from bank to bank and light each star.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/ice-etch/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/ice-etch/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py ice-etch"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
